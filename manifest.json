@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Reels Speed - Instagram 2x",
+  "version": "1.0.0",
+  "description": "Instagram web'de Reels ve videolar için oynatma hızı kontrolü. Varsayılan 2x, 0.25x - 3x arası.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
